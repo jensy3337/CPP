@@ -66,10 +66,10 @@ This project can be further enhanced by:<br>
 Adding file handling for data storage<br>
 Creating a graphical user interface (GUI)<br>
 Integrating a database system<br>
-💻 Technologies Used<br>
+Technologies Used<br>
 C++<br>
 Object-Oriented Programming (OOP)<br>
-🚀 Future Improvements<br>
+Future Improvements<br>
 File handling for permanent storage<br>
 User login system<br>
 GUI-based application<br>
